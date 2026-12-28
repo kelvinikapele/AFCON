@@ -1,0 +1,444 @@
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #ffffff;
+    color: #1f2937;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+nav {
+    width: 100%;
+    height: auto;
+    padding: 18px 7%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    position: relative;
+    z-index: 100;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* LOGO */
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #087f5b;
+    letter-spacing: -1px;
+    cursor: pointer;
+}
+
+.logo span {
+    color: #f4a623;
+}
+
+/* LOGIN AND REGISTER */
+
+.auth {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.auth a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.auth a:first-child {
+    color: #087f5b;
+    padding: 12px 18px;
+}
+
+.auth a:first-child:hover {
+    color: #f4a623;
+}
+
+.auth a:last-child {
+    background: #087f5b;
+    color: #ffffff;
+    padding: 13px 23px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(8, 127, 91, 0.2);
+}
+
+.auth a:last-child:hover {
+    background: #065f46;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   SERVICE MENU
+========================= */
+
+.service-menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.service-menu a {
+    text-decoration: none;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.service-menu a:hover {
+    color: #087f5b;
+}
+
+.service-menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 3px;
+    background: #087f5b;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.service-menu a:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   NAVIGATION DROPDOWN
+========================= */
+
+.navigation {
+    position: relative;
+    align-self: flex-start;
+}
+
+.menu-toggle {
+    background: #087f5b;
+    color: #ffffff;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.menu-toggle:hover {
+    background: #065f46;
+}
+
+/* DROPDOWN MENU */
+
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: calc(100% + 10px);
+    width: 210px;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+    border-radius: 8px;
+    padding: 8px 0;
+    z-index: 200;
+}
+
+.dropdown-menu.active {
+    display: block;
+}
+
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px 18px;
+    text-decoration: none;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.dropdown-menu a:hover {
+    background: #f0fdf4;
+    color: #087f5b;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+    nav {
+        padding: 18px 4%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .service-menu {
+        gap: 20px;
+    }
+}
+
+/* =========================
+   MOBILE PHONE
+========================= */
+
+@media (max-width: 650px) {
+    nav {
+        padding: 16px 5%;
+        gap: 18px;
+    }
+
+    .top-bar {
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .auth {
+        gap: 5px;
+    }
+
+    .auth a {
+        font-size: 12px;
+    }
+
+    .auth a:first-child {
+        padding: 10px;
+    }
+
+    .auth a:last-child {
+        padding: 11px 13px;
+    }
+
+    .service-menu {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 22px;
+        padding: 5px 0 12px;
+        white-space: nowrap;
+        scrollbar-width: thin;
+    }
+
+    .service-menu a {
+        font-size: 13px;
+        flex-shrink: 0;
+    }
+
+    .menu-toggle {
+        font-size: 13px;
+        padding: 10px 15px;
+    }
+
+    .dropdown-menu {
+        width: 200px;
+    }
+}
+
+/* Navigation button */
+.menu-toggle {
+    background: #087f5b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Button ikiguswa au mouse ikifika juu */
+.menu-toggle:hover {
+    background: #056747;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.menu-toggle:active {
+    transform: scale(0.95);
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: calc(100% + 10px);
+    width: 210px;
+    background: white;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    padding: 8px 0;
+    z-index: 200;
+}
+
+/* Menu inapofunguka */
+.dropdown-menu.active {
+    display: block;
+    animation: menuOpen 0.3s ease forwards;
+}
+
+/* Animation ya dropdown */
+@keyframes menuOpen {
+    from {
+        opacity: 0;
+        transform: translateX(-15px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+/* Links za dropdown */
+.dropdown-menu a {
+    display: block;
+    padding: 12px 18px;
+    color: #333;
+    text-decoration: none;
+
+    transition: all 0.25s ease;
+}
+
+.dropdown-menu a:hover {
+    background: #e8f5f0;
+    color: #087f5b;
+    padding-left: 25px;
+}
+
+
+
+
+/* Hero Section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    background: #222;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: transform 1s ease, opacity 1s ease;
+}
+
+.slide.active {
+    opacity: 1;
+    transform: translateX(0);
+    z-index: 2;
+}
+
+.slide.previous {
+    opacity: 0;
+    transform: translateX(-100%);
+    z-index: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slide::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.15)
+    );
+}
+
+.hero-text {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 550px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #f39c12;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.hero-btn:hover {
+    background: #d98200;
+    transform: translateY(-4px);
+}
+
+@media (max-width: 600px) {
+    .hero {
+        height: 380px;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+}
